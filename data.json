@@ -1,5 +1,5 @@
 {
-  "version": "1.191",
+  "version": "1.192",
   "meta": {
     "channelTitle": "Ali MacKensie ",
     "channelId": "UC24iC-l2nMOCRLvWNuArizw",
@@ -11,7 +11,7 @@
     "videoCount": 152,
     "channelViews": 69469,
     "channelCreatedAt": "2021-09-15T19:42:23.190392Z",
-    "lastUpdated": "2026-12-12T19:00:47.047Z",
+    "lastUpdated": "2026-12-13T07:00:47.090Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 128,
@@ -362,6 +362,10 @@
     },
     {
       "date": "2026-12-12",
+      "subscriberCount": 67
+    },
+    {
+      "date": "2026-12-13",
       "subscriberCount": 67
     }
   ],
